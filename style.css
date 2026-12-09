@@ -44,7 +44,7 @@ p {
 }
 
 #presentation {
-  background-image: url("images/index-header-bg.jpg");
+  background-image: url("index-header-bg.jpg");
   background-position: center;
   background-size: cover;
   padding: 200px 0;
