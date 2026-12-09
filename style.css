@@ -1,0 +1,268 @@
+h1, h2, h3 {
+  text-align: center;
+  color: #6f4d43;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #ad9478;
+}
+
+main {
+  flex: 1;
+}
+
+p {
+  line-height: 1.5;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-size: 20px;
+}
+
+#menu li a {
+  display: inline-block;
+  padding: 14px 16px;
+  color: #bbaaa1;
+  text-decoration: none;
+  font-size: 30px;
+}
+
+#menu li {
+  display: inline-block;
+}
+
+#menu {
+  list-style-type: none;
+  background-color: #4b3832;
+  margin: 0;
+  padding: 10px 0;
+}
+
+#presentation {
+  background-image: url("images/index-header-bg.jpg");
+  background-position: center;
+  background-size: cover;
+  padding: 200px 0;
+  margin: 0;
+  text-align: center;
+  line-height: 2;
+  font-size: 600%;
+  font-family: fantasy;
+}
+
+#presentation h1 {
+  color: #f3f1e7;
+}
+
+footer {
+  padding: 25px 0;
+  background: #423e3e;
+  color: #827164;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.bg_blue {
+  padding: 50px;
+}
+
+.white_wrapper {
+  padding: 0;
+  border: 1px solid black;
+  width: 100%;
+  margin: 0 auto;
+  background-color: #ffffff;
+}
+
+.container {
+  padding: 0;
+  width: 96%;
+  max-width: 760px;
+}
+
+table {
+  text-align: center;
+  border: 1px solid #423e3e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#tableMenu {
+  width: 80%;
+  margin: 0 auto;
+  table-layout: fixed;
+}
+
+textarea {
+  width: 500px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input, label {
+  padding-top: 20px;
+  padding-bottom: 5px;
+  width: 550px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 25px;
+}
+
+.save {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#Reg, #Author {
+  background-color: #6f4d43;
+  color: #ffffffcd;
+  width: 550px;
+  height: 45px;
+  border: none;
+}
+
+#send, #reset {
+  background-color: #6f4d43;
+  color: #ffffffcd;
+  width: 500px;
+  height: 45px;
+  border: none;
+}
+
+#H1 {
+  padding-top: 50px;
+  font-size: 50px;
+}
+
+.col-sm {
+  padding: 0;
+}
+
+#menu, footer, .bg_blue, .white_wrapper, #presentation {
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+form input[type="text"], form input[type="password"], textarea, img {
+  border-radius: 8px;
+}
+
+/* ===== ПСЕВДОКЛАССЫ ===== */
+
+/* наведение курсора на кнопки */
+#Reg:hover, #Author:hover, #send:hover, #reset:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover,
+input[type="reset"]:hover {
+  background: #5a4038;
+}
+
+/* наведение курсора на ссылки */
+a:hover {
+  color: #f3f1e7;
+}
+
+/* нажатие на кнопки */
+#Reg:active, #Author:active, #send:active, #reset:active,
+input[type="submit"]:active,
+input[type="button"]:active,
+input[type="reset"]:active {
+  background: #2e211c;
+}
+
+/* нажатие на ссылки */
+a:active {
+  color: #5e0505;
+}
+
+/* посещённые ссылки меню — не становятся «синенькими» */
+#menu li a:visited {
+  color: #bbaaa1;
+}
+
+/* фокус в полях ввода */
+form input[type="text"]:focus,
+form input[type="password"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: #8a674d;
+}
+
+/* ===== АДАПТИВНОСТЬ ДЛЯ ТЕЛЕФОНОВ ===== */
+@media (max-width: 700px) {
+
+  #menu {
+    padding: 10px 0;
+  }
+
+  #menu li {
+    display: block;
+    text-align: center;
+  }
+
+  #menu li a {
+    display: block;
+    padding: 12px 16px;
+  }
+
+  #presentation {
+    padding: 100px 10px;
+    font-size: 200%;
+  }
+
+  .bg_blue, .bg-blue {
+    padding: 15px;
+  }
+
+  .white_wrapper, .white-wrapper {
+    width: 90%;
+    padding: 15px;
+    min-height: auto;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  td {
+    padding: 6px;
+  }
+
+  form button,
+  form input[type="submit"],
+  #Reg, #Author, #send, #reset {
+    padding: 12px 20px;
+    width: 100%;
+    max-width: 550px;
+    box-sizing: border-box;
+  }
+
+  textarea,
+  form input[type="text"],
+  form input[type="password"],
+  form textarea,
+  input, label {
+    max-width: 100%;
+  }
+}
